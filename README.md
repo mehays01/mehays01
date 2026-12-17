@@ -9,7 +9,7 @@
 
 ---
 
-I’m a computer science student at **UCF**, graduating with my bachelor’s in **May 2027**. I’m interested in **data engineering** and **database development**, and I’m currently a **QA database development intern**.
+I’m a computer science student at **UCF**, graduating with my bachelor’s in **May 2027**. I’m interested in **data engineering** and **database development**, and I’m currently a **database development intern**.
 
 ## 💖 About me
 
