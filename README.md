@@ -1,33 +1,30 @@
 <div align="center">
 
-# 🌸 Hi, I’m Mary! 🎀
-
-### ✨ CS student • database girlie • future data engineer ✨
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4000&pause=500&color=FFFFFF&center=true&vCenter=true&multiline=true&width=800&height=75&lines=%F0%9F%8C%B8+Hi%2C+I%E2%80%99m+Mary!+%F0%9F%8E%80;%E2%9C%A8+CS+student+%E2%80%A2+database+girlie+%E2%80%A2+future+data+engineer+%E2%9C%A8)](https://git.io/typing-svg)
 
 ![SQL](https://img.shields.io/badge/SQL-ff69b4?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-f78fb3?style=for-the-badge) ![C](https://img.shields.io/badge/C-c39bd3?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-e8a0bf?style=for-the-badge) ![More to come](https://img.shields.io/badge/More_to_come-d7bde2?style=for-the-badge)
 </div>
 
 ---
+## 💖 About Me
 
-I’m a computer science student at **UCF**, graduating with my bachelor’s in **May 2027**. I’m interested in **data engineering** and **database development**, and I’m currently a **database development intern**.
-
-## 💖 About me
+I’m a computer science student at **UCF**, graduating with my bachelor’s in **May 2027**. I’m interested in **data engineering** and **database development**, and I’m currently working as a **business intelligence intern**.
 
 I like working on the data side of a system: how information is structured, stored and queried. In class projects I’ve worked as both a database developer and a project manager, so I care about the schema and about keeping the team on track.
 
-## 🛠️ My toolkit
+## 🛠️ My Toolkit
 
-- 💗 **Strongest:** SQL
+- 💗 **Strongest:** SQL, SSRS, SSIS
 - 🌷 **Comfortable with:** Python, C, Java
-- 🌱 **Learning:** R, C#, Powershell
+- 🌱 **Learning:** C#, Powershell
 
-## 🎀 Class projects
+## 🎀 Projects
 
 - **Checkpoint:** a group project for managing game development, with tasks, milestones, bug reports and playtest feedback. Built with MongoDB, Express, React and Node.js in TypeScript, with a React Native companion app.
 - **collab.dev:** a group project for a contact manager that grew into a developer networking platform. Built with Linux, Apache, MySQL, and PHP.
-- **Bookstore Management System:** a MySQL database organized into schema, table, query and view scripts.
+- **Bookstore Management System:** a MySQL database organized into schema, table, query and view scripts with a simple PHP frontend.
 
-## 📊 My GitHub sparkle
+## 📊 My GitHub Stats
 
 <div align="center">
 
@@ -37,10 +34,12 @@ I like working on the data side of a system: how information is structured, stor
 
 </div>
 
-## 🔮 What I’m looking for
+## 🔮 What I’m Looking For
 
-Data engineering and database development roles where I can keep learning and help build reliable data systems.
+data engineer and junior database developer roles where I can keep learning and help build reliable data systems.
 
-## 💌 Let’s be friends (or coworkers!)
+## 💌 Let’s Be Friends (or Coworkers!)
 
-[LinkedIn](https://www.linkedin.com/in/mary-katherine-hays-6b907a25a)
+check out my [LinkedIn](https://www.linkedin.com/in/mary-katherine-hays-6b907a25a)
+
+contact me at my [email](marykatherinehays@outlook.com)
